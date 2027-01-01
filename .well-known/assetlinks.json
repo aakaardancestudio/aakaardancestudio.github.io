@@ -1,10 +1,16 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.aakaardancestudio.app",
-      "sha256_cert_fingerprints": ["CF:8A:53:B6:F9:6A:42:03:12:3A:1B:21:FE:04:C9:61:F5:28:EA:9F:EE:44:F4:DA:12:9F:03:C8:F7:8E:9D:85"]
+      "sha256_cert_fingerprints": [
+        "9D:B4:5F:58:6D:24:3D:9B:A7:BC:62:B1:3B:F1:BD:B2:C0:16:5A:DA:12:A0:47:36:BC:36:CF:C4:61:47:85:A8",
+        "59:15:A3:92:CB:23:5A:85:24:13:20:EB:15:01:92:7E:29:51:22:0A:33:FB:9A:5E:F3:29:5B:75:6B:24:A9:C8",
+        "CF:8A:53:B6:F9:6A:42:03:12:3A:1B:21:FE:04:C9:61:F5:28:EA:9F:EE:44:F4:DA:12:9F:03:C8:F7:8E:9D:85"
+      ]
     }
   }
 ]
